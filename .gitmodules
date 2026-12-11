@@ -8,6 +8,3 @@
 [submodule "bigmemory"]
 	path = bigmemory
 	url = https://github.com/kaneplusplus/bigmemory
-[submodule "preference"]
-	path = preference
-	url = https://github.com/kaneplusplus/preference
